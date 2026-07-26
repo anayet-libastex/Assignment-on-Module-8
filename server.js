@@ -1,6 +1,5 @@
 const express = require("express");
 const app = express();
-require("dotenv").config();
 
 //Home Route
 app.get("/", (req, res) => {
@@ -33,6 +32,6 @@ app.get("/students", (req, res) => {
     })
 })
 
-app.listen(process.env.PORT, () => {
-    console.log(`Server is running on Port ${process.env.PORT}`)
+app.listen(5000, () => {
+    console.log(`Server is running on Port 5000`)
 })
